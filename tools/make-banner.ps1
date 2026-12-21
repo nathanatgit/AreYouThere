@@ -33,7 +33,7 @@ html,body{margin:0;background:transparent}
 <div class="ns"><div class="n"><span class="i"></span>摄像头按需开启：检测时短暂亮起，操作键鼠时不检测。</div>
 <div class="n"><span class="i"></span>兼容 PowerToys Awake：开着 Awake，离开后也能自动锁定。</div>
 <div class="n"><span class="i"></span>可选坐姿提醒：弯腰低头、离屏幕太近时提醒你。</div></div>
-<div class="chips"><span>Native Windows</span><span>Offline</span><span>MIT Open Source</span></div></div>
+<div class="chips"><span>Native Windows</span><span>Offline</span><span>MITNC Open Source</span></div></div>
 <img class="shot" src="$(File-Uri $Screenshot)"></div>
 "@
 

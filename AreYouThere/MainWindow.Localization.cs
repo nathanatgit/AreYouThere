@@ -107,7 +107,7 @@ public sealed partial class MainWindow
         ((ComboBoxItem)LanguageBox.Items[0]).Content = L.T("跟随系统", "System default");
         ShowNoticesLink.Content = L.T("重新显示已关闭的提示", "Show dismissed notices again");
         var version = System.Reflection.Assembly.GetExecutingAssembly().GetName().Version?.ToString(3);
-        AboutText.Text = L.T($"在吗 AreYouThere v{version} · MIT 许可证 · 开源免费", $"AreYouThere v{version} · MIT License · Free and open source");
+        AboutText.Text = L.T($"在吗 AreYouThere v{version} · MITNC 许可证 · 开源免费", $"AreYouThere v{version} · MITNC License · Free and open source");
         ToolTipService.SetToolTip(RepoLink, L.T("在浏览器中打开", "Open in browser"));
         RepoLinkText.Text = L.T("github.com/nathanatgit/AreYouThere（在浏览器中打开）", "github.com/nathanatgit/AreYouThere (opens in browser)");
         PreviewTitle.Text = L.T("摄像头预览", "Camera preview");
